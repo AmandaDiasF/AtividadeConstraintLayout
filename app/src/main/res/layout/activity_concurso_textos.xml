@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:layout_editor_absoluteX="5dp"
+    tools:layout_editor_absoluteY="113dp">
+
+    <TextView
+        android:id="@+id/tvTopo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#6A00F4"
+        android:padding="16dp"
+        android:text="Constraint Layout Atividade 3"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvMelhorTexto"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Melhor Texto"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTopo" />
+
+    <TextView
+        android:id="@+id/tvTextoEsquerda"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="8dp"
+        android:background="#EAEAEA"
+        android:padding="12dp"
+        android:text="Morbi in ultrices orci, porttitor tempus ex. Etiam ac posuere est, vitae venenatis turpis. Curabitur nibh est, tempus non bibendum non, euismod vel lectus. Etiam vel accumsan ex."
+        android:textAlignment="viewStart"
+        app:layout_constraintEnd_toStartOf="@id/tvTextoDireita"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvMelhorTexto"
+        app:layout_constraintWidth_percent="0.45" />
+
+    <TextView
+        android:id="@+id/tvTextoDireita"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:background="#EAEAEA"
+        android:padding="12dp"
+        android:text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam interdum a nunc quis condimentum."
+        android:textAlignment="viewStart"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tvTextoEsquerda"
+        app:layout_constraintTop_toBottomOf="@id/tvMelhorTexto"
+        app:layout_constraintWidth_percent="0.45" />
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/barrierTextos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="tvTextoEsquerda,tvTextoDireita" />
+
+    <Button
+        android:id="@+id/btnEsquerda"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="136dp"
+        android:text="ESQUERDA"
+        app:layout_constraintEnd_toStartOf="@id/btnEmpate"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/barrierTextos" />
+
+    <Button
+        android:id="@+id/btnEmpate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="136dp"
+        android:text="EMPATE"
+        app:layout_constraintEnd_toStartOf="@id/btnDireita"
+        app:layout_constraintStart_toEndOf="@id/btnEsquerda"
+        app:layout_constraintTop_toBottomOf="@id/barrierTextos" />
+
+    <Button
+        android:id="@+id/btnDireita"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="136dp"
+        android:text="DIREITA"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/btnEmpate"
+        app:layout_constraintTop_toBottomOf="@id/barrierTextos" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

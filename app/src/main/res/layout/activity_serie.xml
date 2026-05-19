@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#2B2B2B"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvNetflix"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Netflix"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:background="#E50914"
+        android:padding="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/tvNomeSerie"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Android"
+        android:textColor="#FFFFFF"
+        app:drawableBottomCompat="@drawable/ic_arrow_down"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvNetflix" />
+
+    <TextView
+        android:id="@+id/tvEp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="T1:E025"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/tvNomeSerie"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <ImageView
+        android:id="@+id/imgSerie"
+        android:layout_width="0dp"
+        android:layout_height="220dp"
+        android:layout_marginTop="16dp"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/ic_launcher"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvEp" />
+
+    <SeekBar
+        android:id="@+id/seekBar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:max="100"
+        android:progress="50"
+        app:layout_constraintTop_toBottomOf="@id/imgSerie"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/tvTempoAtual"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="20:00"
+        android:textColor="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/seekBar"
+        app:layout_constraintStart_toStartOf="@id/seekBar"/>
+
+    <TextView
+        android:id="@+id/tvTempoFinal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="40:00"
+        android:textColor="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/seekBar"
+        app:layout_constraintEnd_toEndOf="@id/seekBar"/>
+
+    <ImageView
+        android:id="@+id/imgVoltar"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="24dp"
+        android:src="@drawable/ic_replay_10"
+        app:tint="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/tvTempoAtual"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/imgPlay"/>
+
+    <ImageView
+        android:id="@+id/imgPlay"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="24dp"
+        android:src="@android:drawable/ic_media_play"
+        app:tint="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/tvTempoAtual"
+        app:layout_constraintStart_toEndOf="@id/imgVoltar"
+        app:layout_constraintEnd_toStartOf="@id/imgTela"/>
+
+    <ImageView
+        android:id="@+id/imgTela"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="24dp"
+        android:src="@drawable/ic_setting"
+        app:tint="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/tvTempoAtual"
+        app:layout_constraintStart_toEndOf="@id/imgPlay"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
